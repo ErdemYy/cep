@@ -1,6 +1,7 @@
 {
   "name": "cep",
   "version": "1.0.1",
+  "license": "MIT",
   "private": true,
   "description": "Cep — Paran senin kontrolünde. Local-first kişisel finans PWA.",
   "type": "module",

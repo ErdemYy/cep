@@ -20,6 +20,6 @@
 
 ## Açık konular
 1. Fiziksel iPhone, iPad, Android kabulü — [DEVICE_ACCEPTANCE_CHECKLIST_TR.md](DEVICE_ACCEPTANCE_CHECKLIST_TR.md)
-2. Lisans seçimi (öneri MIT) — kullanıcı onayı
+2. ~~Lisans seçimi~~ — tamamlandı: MIT
 3. GitHub yayını — ayrı ve gelecekteki kullanıcı talebi
 4. CI iş akışı taslak; hiç çalıştırılmadı

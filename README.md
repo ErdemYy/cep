@@ -171,4 +171,4 @@ Contributor notes: [CONTRIBUTING.md](CONTRIBUTING.md) · AI agent handoff: [AGEN
 
 ## License
 
-The project owner has not chosen a license yet. Until they do, all rights are reserved. Third-party licenses are listed in [docs/ASSET_LICENSES.md](docs/ASSET_LICENSES.md).
+Cep is released under the [MIT License](LICENSE). Third-party licenses are listed in [docs/ASSET_LICENSES.md](docs/ASSET_LICENSES.md).

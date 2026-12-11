@@ -30,4 +30,4 @@ Lisans metinleri: `src/assets/fonts/LICENSE-Inter.txt`, `src/assets/fonts/LICENS
 - `References/` klasöründeki iki görsel kullanıcının sağladığı yapay zekâ üretimi konsept görselleridir; **uygulamada kullanılmaz**, dağıtıma girmez. Yalnızca `reference-comparison-*.png` karşılaştırmalarında "ürün değil" etiketiyle gösterilir. Bu görsellerde üçüncü taraf marka logoları bulunduğundan `References/` ve `reference-comparison-*.png` herkese açık GitHub deposuna konmadı (`.gitignore`), yalnızca yerelde tutulur.
 
 ## Proje lisansı
-Henüz seçilmedi. Öneri: MIT. `LICENSE` dosyası **kullanıcı onayı bekliyor**.
+MIT. Kullanıcı onayıyla seçildi; metin kök dizindeki [`LICENSE`](../LICENSE) dosyasındadır.

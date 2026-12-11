@@ -179,4 +179,4 @@ Görselleri yeniden üretmek için:
 
 ## Lisans
 
-Proje sahibi henüz bir lisans seçmedi; seçene kadar tüm hakları saklıdır. Üçüncü taraf lisansları: [docs/ASSET_LICENSES.md](docs/ASSET_LICENSES.md).
+Cep, [MIT Lisansı](LICENSE) ile yayımlanır. Üçüncü taraf lisansları: [docs/ASSET_LICENSES.md](docs/ASSET_LICENSES.md).

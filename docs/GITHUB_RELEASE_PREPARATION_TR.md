@@ -3,7 +3,7 @@
 **Bu görev kapsamında GitHub'a hiçbir şey yüklenmedi.** Depo oluşturma, giriş, uzak depo ekleme, commit, tag, push, PR ve Release **yapılmadı**. Yerel klasörde yalnızca `git init` yapıldı; commit yok.
 
 ## Kullanıcının yapacağı adımlar (onay verdiğinde)
-1. Lisansı seç (öneri: MIT) ve `LICENSE` dosyasını ekle.
+1. ~~Lisansı seç ve `LICENSE` dosyasını ekle.~~ Tamamlandı: MIT.
 2. `References/` klasörünü ve karşılaştırma görsellerini herkese açık depoya koyup koymayacağına karar ver (üçüncü taraf marka logoları içeren yapay zekâ görselleri). Koymayacaksan `.gitignore`'a ekle.
 3. Git kimliğini kendin ayarla:
    ```powershell
@@ -40,6 +40,6 @@ CHANGELOG.md içindeki v1.0.0 bölümü kullanılabilir. Canlı adres: https://c
 - Kullanıcının açık talebiyle herkese açık depo oluşturuldu: https://github.com/ErdemYy/cep
 - Commit kimliği GitHub noreply adresidir; kişisel e-posta depoda yoktur.
 - `References/` ve `reference-comparison-*.png` (üçüncü taraf logoları içerir) `.gitignore` ile dışarıda tutuldu.
-- Lisans henüz seçilmedi (öneri: MIT). Seçilene kadar tüm hakları saklıdır.
+- Lisans: MIT (kullanıcı onayıyla eklendi).
 - `.github/workflows/ci.yml` ilk push'ta çalıştı: ilk çalıştırma (48812544729) Chromium yedek geri yükleme testinde yönlendirme yarışı nedeniyle başarısız oldu; uygulama kodunda düzeltildi. Düzeltmeden sonraki çalıştırma (48817862474) başarılı oldu: lint, birim testleri, iki derleme ve üç motorda e2e testleri geçti.
 - GitHub Release ve etiket oluşturulmadı.

@@ -57,5 +57,5 @@ GitHub deposu oluşturma, giriş, remote, commit, tag, push, PR, Release — kul
 
 ## Bilinen açık konular
 - Fiziksel cihaz kabulü: PENDING USER VALIDATION ([liste](docs/DEVICE_ACCEPTANCE_CHECKLIST_TR.md)).
-- Lisans seçimi kullanıcı onayı bekliyor (öneri MIT).
+- Lisans: MIT (`LICENSE`).
 - CI iş akışı (`.github/workflows/ci.yml`) taslaktır, hiç çalıştırılmadı.

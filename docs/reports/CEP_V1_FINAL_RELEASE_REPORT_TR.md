@@ -295,7 +295,7 @@ Otomatik piksel karşılaştırmalı görsel regresyon testi **yok**. Görsel ka
 
 ## 46. Lisans denetimi
 - Yazı tipleri OFL-1.1, ikonlar ISC (lucide). Bağımlılıklar MIT veya Apache-2.0. Marka varlıkları projeye özgü.
-- Proje lisansı seçilmedi; öneri MIT. **Kullanıcı onayı bekliyor.**
+- Proje lisansı: MIT (kullanıcı onayıyla, `LICENSE`).
 - References görsellerinde üçüncü taraf logolar var; uygulamada kullanılmıyor.
 - Ayrıntı: [ASSET_LICENSES.md](../ASSET_LICENSES.md).
 
@@ -324,7 +324,7 @@ Yapılmayanlar:
 - `workers.dev` üzerinde NEL başlığı kapatılamıyor; http→https yönlendirmesi yok.
 - Bildirimler yalnızca uygulama açıkken ya da izin verilmiş tarayıcı bildirimiyle çalışır; push sunucusu yoktur.
 - CI hiç çalıştırılmadı.
-- Lisans seçilmedi.
+- Lisans: MIT.
 
 ## 50. Fiziksel cihaz kabul listesi
 30 adımlık liste: [DEVICE_ACCEPTANCE_CHECKLIST_TR.md](../DEVICE_ACCEPTANCE_CHECKLIST_TR.md). **Durum: PENDING USER VALIDATION.**
