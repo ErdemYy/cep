@@ -1,7 +1,7 @@
 # Proje Durumu
 
 **Sürüm:** 1.0.0 · **Son güncelleme:** 2026-12-11
-**Canlı:** https://cep-app.iz-app.workers.dev · **Cloudflare sürüm kimliği:** `7a8e34a7-335b-4ab3-bb19-e3f424b09409`
+**Canlı:** https://cep-app.iz-app.workers.dev · **Cloudflare sürüm kimliği:** `2fd3ac17-4973-456b-8a74-5820cc042ef0`
 **Genel durum:** READY FOR FINAL DEVICE ACCEPTANCE — fiziksel cihaz kabulü PENDING USER VALIDATION; GitHub yayını ertelendi.
 
 | Paket | Kapsam | Durum | Kanıt |

@@ -94,8 +94,14 @@ const sheetHistory = (() => {
       top?.close()
     })
   }
+  let leaving = false
   return {
     isTop(id: string) { return stack[stack.length - 1]?.id === id },
+    /** Tam sayfa gezinmeden önce: bekleyen history.back() iptal edilir, yoksa gezinmeyi yarıda keser. */
+    leave() {
+      leaving = true
+      if (pendingBack !== null) { window.clearTimeout(pendingBack); pendingBack = null }
+    },
     open(id: string, close: () => void) {
       if (pendingBack !== null) {
         window.clearTimeout(pendingBack)
@@ -108,6 +114,7 @@ const sheetHistory = (() => {
       const i = stack.findIndex(x => x.id === id)
       if (i === -1) return // geri tuşuyla zaten kapandı
       stack.splice(i, 1)
+      if (leaving) return
       if (pendingBack !== null) window.clearTimeout(pendingBack)
       pendingBack = window.setTimeout(() => {
         pendingBack = null
@@ -116,6 +123,15 @@ const sheetHistory = (() => {
     },
   }
 })()
+
+/**
+ * Uygulamayı belirtilen adresle tamamen yeniden yükler (silme ve geri yükleme sonrası).
+ * Açık modalların kapanırken ertelediği history.back() çağrıları bu gezinmeyi iptal edemez.
+ */
+export function hardNavigate(path: string) {
+  sheetHistory.leave()
+  window.location.replace(path)
+}
 
 
 /**

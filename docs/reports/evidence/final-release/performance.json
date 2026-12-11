@@ -1,34 +1,34 @@
 {
-  "measuredAt": "2026-12-11T15:14:13.003Z",
+  "measuredAt": "2026-12-11T15:36:20.262Z",
   "environment": "Node v26.13.1 (win32)",
   "unit": "ms (5 tekrar ortalaması)",
   "results": {
     "100": {
-      "balances": 0.16,
-      "monthFlow": 0.06,
-      "categoryBreakdownYear": 0.15,
-      "netWorth": 0.23,
-      "cardOverview": 0.11,
-      "monthlyComparison12": 0.27,
-      "budgetAndInsights": 6.07
+      "balances": 0.08,
+      "monthFlow": 0.04,
+      "categoryBreakdownYear": 0.08,
+      "netWorth": 0.09,
+      "cardOverview": 0.04,
+      "monthlyComparison12": 0.19,
+      "budgetAndInsights": 3
     },
     "1000": {
-      "balances": 0.3,
-      "monthFlow": 0.05,
-      "categoryBreakdownYear": 0.14,
-      "netWorth": 0.28,
-      "cardOverview": 0.25,
-      "monthlyComparison12": 0.91,
-      "budgetAndInsights": 0.73
+      "balances": 0.2,
+      "monthFlow": 0.06,
+      "categoryBreakdownYear": 0.1,
+      "netWorth": 0.24,
+      "cardOverview": 0.22,
+      "monthlyComparison12": 0.53,
+      "budgetAndInsights": 0.5
     },
     "10000": {
-      "balances": 1.92,
-      "monthFlow": 0.24,
-      "categoryBreakdownYear": 1.16,
-      "netWorth": 0.95,
-      "cardOverview": 0.66,
-      "monthlyComparison12": 4.01,
-      "budgetAndInsights": 2.16
+      "balances": 1.08,
+      "monthFlow": 0.1,
+      "categoryBreakdownYear": 0.57,
+      "netWorth": 0.54,
+      "cardOverview": 0.3,
+      "monthlyComparison12": 1.77,
+      "budgetAndInsights": 1
     }
   }
 }

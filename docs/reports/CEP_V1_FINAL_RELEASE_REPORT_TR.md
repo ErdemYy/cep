@@ -2,7 +2,7 @@
 
 **Tarih:** 2026-12-11
 **Canlı adres:** https://cep-app.iz-app.workers.dev
-**Cloudflare sürüm kimliği:** `7a8e34a7-335b-4ab3-bb19-e3f424b09409`
+**Cloudflare sürüm kimliği:** `2fd3ac17-4973-456b-8a74-5820cc042ef0`
 
 **Durum:**
 
@@ -280,7 +280,7 @@ Otomatik piksel karşılaştırmalı görsel regresyon testi **yok**. Görsel ka
 - Kanıt: `live-production.png`.
 
 ## 43. Cloudflare version ID
-- Güncel: `7a8e34a7-335b-4ab3-bb19-e3f424b09409`
+- Güncel: `2fd3ac17-4973-456b-8a74-5820cc042ef0`
 - Önceki: `7ffef8bb-1183-4663-83fc-b4ca60b66550` ve ilk yayın `34b9ca00-7913-4329-8e6d-ae2e482a5a61`. Geri alma talimatı: [UPDATE_AND_ROLLBACK.md](../UPDATE_AND_ROLLBACK.md).
 
 ## 44. Profesyonel README

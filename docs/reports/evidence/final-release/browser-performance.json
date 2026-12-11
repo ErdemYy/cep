@@ -1,48 +1,48 @@
 {
-  "measuredAt": "2026-12-11T15:15:41.227Z",
+  "measuredAt": "2026-12-11T15:44:19.857Z",
   "environment": "Playwright Chromium, yerel vite preview (dist), ağ kısıtlaması yok, 390×844 mobil emülasyon, soğuk önbellek, 5 tekrar",
   "unit": "ms / KB",
   "average": {
-    "domContentLoaded": 86,
-    "load": 86,
-    "fcp": 116,
-    "onboardingVisible": 305,
+    "domContentLoaded": 75,
+    "load": 76,
+    "fcp": 255,
+    "onboardingVisible": 288,
     "transferKB": 178
   },
   "runs": [
     {
-      "domContentLoaded": 91,
-      "load": 92,
-      "fcp": 288,
-      "interactiveOnboarding": 330,
+      "domContentLoaded": 78,
+      "load": 78,
+      "fcp": 256,
+      "interactiveOnboarding": 299,
       "transferKB": 178
     },
     {
-      "domContentLoaded": 84,
-      "load": 84,
-      "fcp": 296,
-      "interactiveOnboarding": 326,
+      "domContentLoaded": 71,
+      "load": 71,
+      "fcp": 244,
+      "interactiveOnboarding": 287,
       "transferKB": 178
     },
     {
-      "domContentLoaded": 85,
-      "load": 85,
-      "fcp": -1,
-      "interactiveOnboarding": 293,
+      "domContentLoaded": 74,
+      "load": 75,
+      "fcp": 252,
+      "interactiveOnboarding": 284,
       "transferKB": 178
     },
     {
-      "domContentLoaded": 85,
-      "load": 85,
-      "fcp": -1,
-      "interactiveOnboarding": 290,
-      "transferKB": 177
+      "domContentLoaded": 79,
+      "load": 80,
+      "fcp": 264,
+      "interactiveOnboarding": 273,
+      "transferKB": 178
     },
     {
-      "domContentLoaded": 84,
-      "load": 85,
-      "fcp": -1,
-      "interactiveOnboarding": 288,
+      "domContentLoaded": 75,
+      "load": 76,
+      "fcp": 260,
+      "interactiveOnboarding": 298,
       "transferKB": 178
     }
   ]

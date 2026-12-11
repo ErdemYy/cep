@@ -4,10 +4,12 @@ Biçim: [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) · Sürümleme:
 
 ## [1.0.1] — 2026-12-11
 
-Cloudflare sürüm kimliği `7a8e34a7-335b-4ab3-bb19-e3f424b09409`.
+Cloudflare sürüm kimliği `2fd3ac17-4973-456b-8a74-5820cc042ef0`.
 
 ### Düzeltildi
 - Telefonda açılır pencere (alt sayfa/diyalog) açıkken ekranı sürüklemek sayfayı sağa sola oynatıyordu. Artık pencere açıkken arkadaki sayfa iOS dahil kilitleniyor (`position: fixed`), pencere yalnızca dikey kaydırılıyor (`touch-action: pan-y`), sayfanın yatay esnemesi kapalı ve kapanınca kaydırma konumu geri geliyor. Üç tarayıcı motorunda e2e testiyle doğrulandı (Chromium'da gerçek dokunmatik sürükleme olaylarıyla).
+
+- Silme veya geri yükleme sonrası ana sayfaya yönlendirme, kapanan pencerenin ertelenmiş `history.back()` çağrısıyla iptal olabiliyordu; kullanıcı veri sayfasında kalabiliyordu. Tam sayfa gezinme artık bekleyen geri adımını iptal ediyor (`hardNavigate`). İlk GitHub Actions çalıştırması bu yarışı yakaladı.
 
 ### Eklendi
 - Pazarlama afişleri (`docs/marketing/en`, `docs/marketing/tr`) ve yenilenen README'ler.

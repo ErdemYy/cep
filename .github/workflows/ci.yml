@@ -1,4 +1,4 @@
-# TASLAK — Bu iş akışı hiç çalıştırılmadı. Depo GitHub'a yüklendiğinde ilk sonucu kontrol edin.
+# Her push ve pull request için typecheck, lint, birim, derleme ve üç motorda e2e testleri.
 name: ci
 on: [push, pull_request]
 permissions:

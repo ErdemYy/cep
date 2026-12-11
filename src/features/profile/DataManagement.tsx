@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { useFinance } from '../../app/store'
 import { PageHeader } from '../../app/Layout'
 import { useBusy } from '../../app/pwa'
-import { Banner, Button, ConfirmDialog, SegmentedControl, Sheet, useToast } from '../../components/ui'
+import { Banner, Button, ConfirmDialog, hardNavigate, SegmentedControl, Sheet, useToast } from '../../components/ui'
 import { Icon } from '../../components/ui/Icon'
 import { Field } from '../../components/ui/fields'
 import { BackupError, checkPasswordStrength, createBackupArchive, encryptArchive, isEncrypted, openBackupFile, restoreBackup, type ParsedBackup, LIMITS } from '../../db/backup'
@@ -79,7 +79,7 @@ export default function DataManagement() {
           <p className="small">Onaylamak için aşağıya <strong>SİL</strong> yaz. Bu işlem geri alınamaz.</p>
           <Field label="Onay metni"><input className="input" value={wipeText} onChange={e => setWipeText(e.target.value)} autoComplete="off" /></Field>
           <Button variant="danger-solid" size="lg" block disabled={wipeText.trim().toLocaleUpperCase('tr-TR') !== 'SİL'} onClick={async () => {
-            try { await wipeAllData(); try { sessionStorage.removeItem('cep.onboardingSkipped') } catch { /* yok say */ } setWipeStep(0); toast('Tüm veriler silindi.'); location.assign('/') } catch (e) { toast((e as Error).message, 'error') }
+            try { await wipeAllData(); try { sessionStorage.removeItem('cep.onboardingSkipped') } catch { /* yok say */ } setWipeStep(0); toast('Tüm veriler silindi.'); hardNavigate('/') } catch (e) { toast((e as Error).message, 'error') }
           }}>Kalıcı olarak sil</Button>
         </div>
       </Sheet>
@@ -190,7 +190,7 @@ function RestoreSheet({ onClose }: { onClose(): void }) {
         onConfirm={async () => {
           if (!parsed) return
           setConfirm(false); setBusy(true)
-          try { await restoreBackup(parsed); toast('Yedek geri yüklendi.'); onClose(); location.assign('/') } catch (e) { setErr(`Geri yükleme tamamlanamadı: ${(e as Error).message}`) } finally { setBusy(false) }
+          try { await restoreBackup(parsed); toast('Yedek geri yüklendi.'); hardNavigate('/'); onClose() } catch (e) { setErr(`Geri yükleme tamamlanamadı: ${(e as Error).message}`) } finally { setBusy(false) }
         }} />
     </Sheet>
   )
