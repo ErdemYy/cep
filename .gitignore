@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.work/
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.env.example
+*.cepbackup
+graphify-out/cache/
+test-results/
+playwright-report/
+browser-profiles/
+*.log
+qa/private/
+# Kişisel finans verileri asla depoya girmez
+private-data/
+*.receipt.*
+
+# Herkese açık depoya girmeyenler
+# Kullanıcının yapay zekâ konsept görselleri üçüncü taraf logoları içerir; yalnızca yerelde tutulur.
+References/
+docs/reports/evidence/final-release/reference-comparison-*.png
+# graphify iç önbellek/durum dosyaları
+graphify-out/.graphify_*
+graphify-out/manifest.json

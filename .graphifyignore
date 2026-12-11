@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.work/
+.wrangler/
+test-results/
+playwright-report/
+References/
+docs/
+public/
+*.png
+*.webp
+*.woff2
+*.ttf
+*.pdf
+*.cepbackup
+package-lock.json

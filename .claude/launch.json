@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "cep-showcase", "runtimeExecutable": "npx", "runtimeArgs": ["vite", "preview", "--outDir", ".work/showcase-dist", "--port", "5192", "--strictPort"], "port": 5192 },
+    { "name": "cep-prod", "runtimeExecutable": "npx", "runtimeArgs": ["vite", "preview", "--port", "5191", "--strictPort"], "port": 5191 }
+  ]
+}

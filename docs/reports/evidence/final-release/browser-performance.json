@@ -1,0 +1,49 @@
+{
+  "measuredAt": "2026-12-11T15:15:41.227Z",
+  "environment": "Playwright Chromium, yerel vite preview (dist), ağ kısıtlaması yok, 390×844 mobil emülasyon, soğuk önbellek, 5 tekrar",
+  "unit": "ms / KB",
+  "average": {
+    "domContentLoaded": 86,
+    "load": 86,
+    "fcp": 116,
+    "onboardingVisible": 305,
+    "transferKB": 178
+  },
+  "runs": [
+    {
+      "domContentLoaded": 91,
+      "load": 92,
+      "fcp": 288,
+      "interactiveOnboarding": 330,
+      "transferKB": 178
+    },
+    {
+      "domContentLoaded": 84,
+      "load": 84,
+      "fcp": 296,
+      "interactiveOnboarding": 326,
+      "transferKB": 178
+    },
+    {
+      "domContentLoaded": 85,
+      "load": 85,
+      "fcp": -1,
+      "interactiveOnboarding": 293,
+      "transferKB": 178
+    },
+    {
+      "domContentLoaded": 85,
+      "load": 85,
+      "fcp": -1,
+      "interactiveOnboarding": 290,
+      "transferKB": 177
+    },
+    {
+      "domContentLoaded": 84,
+      "load": 85,
+      "fcp": -1,
+      "interactiveOnboarding": 288,
+      "transferKB": 178
+    }
+  ]
+}
