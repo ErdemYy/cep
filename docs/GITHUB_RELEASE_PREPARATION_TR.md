@@ -41,5 +41,5 @@ CHANGELOG.md içindeki v1.0.0 bölümü kullanılabilir. Canlı adres: https://c
 - Commit kimliği GitHub noreply adresidir; kişisel e-posta depoda yoktur.
 - `References/` ve `reference-comparison-*.png` (üçüncü taraf logoları içerir) `.gitignore` ile dışarıda tutuldu.
 - Lisans henüz seçilmedi (öneri: MIT). Seçilene kadar tüm hakları saklıdır.
-- `.github/workflows/ci.yml` ilk push'ta çalıştı: ilk çalıştırma (48812544729) Chromium yedek geri yükleme testinde yönlendirme yarışı nedeniyle başarısız oldu; uygulama kodunda düzeltildi. Sonraki çalıştırmanın sonucu GitHub Actions sekmesinde görülür.
+- `.github/workflows/ci.yml` ilk push'ta çalıştı: ilk çalıştırma (48812544729) Chromium yedek geri yükleme testinde yönlendirme yarışı nedeniyle başarısız oldu; uygulama kodunda düzeltildi. Düzeltmeden sonraki çalıştırma (48817862474) başarılı oldu: lint, birim testleri, iki derleme ve üç motorda e2e testleri geçti.
 - GitHub Release ve etiket oluşturulmadı.

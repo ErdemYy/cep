@@ -16,6 +16,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/ErdemYy/cep/actions/workflows/ci.yml"><img src="https://github.com/ErdemYy/cep/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+</p>
+
+<p align="center">
   <img src="docs/marketing/tr/hero.webp" alt="Cep: açık ve koyu temada gerçek uygulama ekranları">
 </p>
 
